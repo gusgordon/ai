@@ -1,5 +1,14 @@
 # @ai-sdk/otel
 
+## 1.0.0-canary.118
+
+### Patch Changes
+
+- Updated dependencies [375fdd7]
+- Updated dependencies [f18b08f]
+- Updated dependencies [b4507d5]
+  - ai@7.0.0-canary.172
+
 ## 1.0.0-canary.117
 
 ### Patch Changes

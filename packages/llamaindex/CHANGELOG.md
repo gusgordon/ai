@@ -1,5 +1,14 @@
 # @ai-sdk/llamaindex
 
+## 3.0.0-canary.172
+
+### Patch Changes
+
+- Updated dependencies [375fdd7]
+- Updated dependencies [f18b08f]
+- Updated dependencies [b4507d5]
+  - ai@7.0.0-canary.172
+
 ## 3.0.0-canary.171
 
 ### Patch Changes
